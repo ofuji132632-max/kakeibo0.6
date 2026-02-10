@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* アプリ全体のベーススタイル */
+body {
+  margin: 0;
+  background-color: #f8fafc; /* 薄いグレー背景 */
+  color: #0f172a; /* 濃い文字色 */
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  /* Viteテンプレのmax-width/padding/text-align強制を削除 */
+}
